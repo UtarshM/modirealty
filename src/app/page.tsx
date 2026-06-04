@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import { ButtonLink } from "@/components/button-link";
 import { PropertyCard } from "@/components/property-card";
 import { SectionHeading } from "@/components/section-heading";
@@ -78,27 +80,58 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="rounded-[2rem] border border-[rgba(31,29,26,0.08)] bg-white/82 p-6 shadow-[0_24px_60px_rgba(24,18,10,0.1)]">
-                <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[var(--primary)]">
-                  Quick contact
-                </p>
-                <div className="mt-6 space-y-6">
-                  <div>
-                    <p className="text-sm text-[var(--muted)]">Call or WhatsApp</p>
-                    <a href={siteConfig.phoneHref} className="font-display mt-2 block text-3xl text-[var(--primary-strong)]">
-                      {siteConfig.phoneNumber}
-                    </a>
+              <div className="space-y-5">
+                <div className="hero-glow relative overflow-hidden rounded-[2rem] shadow-[0_24px_60px_rgba(13,45,82,0.22)]">
+                  <div className="relative z-10 grid min-h-[370px] content-between p-6 text-white">
+                    <div className="flex items-start justify-between gap-4">
+                      <div>
+                        <p className="text-sm font-semibold uppercase tracking-[0.16em] text-white/80">
+                          Signature local presence
+                        </p>
+                        <h2 className="font-display mt-3 text-3xl leading-tight">
+                          A sharper blue identity for premium Ahmedabad property guidance.
+                        </h2>
+                      </div>
+                      <div className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em]">
+                        New visual
+                      </div>
+                    </div>
+
+                    <div className="relative overflow-hidden rounded-[1.6rem] border border-white/12 bg-white/8">
+                      <Image
+                        src="/hero-science-city.svg"
+                        alt="Blue-toned skyline illustration for Modi Realty near Science City Ahmedabad"
+                        width={720}
+                        height={480}
+                        className="h-auto w-full"
+                        priority
+                      />
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-sm text-[var(--muted)]">Primary focus area</p>
-                    <p className="mt-2 text-lg font-semibold text-[var(--primary-strong)]">
-                      {siteConfig.primaryLocation}
-                    </p>
+                </div>
+
+                <div className="rounded-[2rem] border border-[rgba(18,38,63,0.08)] bg-white/86 p-6 shadow-[0_24px_60px_rgba(13,45,82,0.1)]">
+                  <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[var(--primary)]">
+                    Quick contact
+                  </p>
+                  <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                    <div className="rounded-[1.5rem] bg-[var(--background)] p-4">
+                      <p className="text-sm text-[var(--muted)]">Call or WhatsApp</p>
+                      <a href={siteConfig.phoneHref} className="font-display mt-2 block text-2xl text-[var(--primary-strong)]">
+                        {siteConfig.phoneNumber}
+                      </a>
+                    </div>
+                    <div className="rounded-[1.5rem] bg-[var(--background)] p-4">
+                      <p className="text-sm text-[var(--muted)]">Primary focus area</p>
+                      <p className="mt-2 text-lg font-semibold text-[var(--primary-strong)]">
+                        {siteConfig.primaryLocation}
+                      </p>
+                    </div>
                   </div>
-                  <div className="rounded-[1.5rem] bg-[var(--background)] p-4">
-                    <p className="text-sm leading-7 text-[var(--muted)]">
-                      We focus on practical property matching, investor clarity, and buyer-friendly
-                      coordination. Ask us for 3 BHK, villa, plot, or premium west Ahmedabad options.
+                  <div className="mt-4 rounded-[1.5rem] bg-[var(--accent-soft)] p-4">
+                    <p className="text-sm leading-7 text-[var(--primary-strong)]">
+                      We now use stronger visual presentation across the site while keeping the
+                      experience focused on real site visits, serious buyers, and fast inquiry action.
                     </p>
                   </div>
                 </div>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { SiteLogo } from "@/components/site-logo";
 import { createWhatsAppHref, siteConfig } from "@/lib/site";
 
 export function SiteFooter() {
@@ -7,7 +8,7 @@ export function SiteFooter() {
     <footer className="border-t border-[rgba(31,29,26,0.08)] bg-[rgba(255,255,255,0.58)]">
       <div className="container-shell grid gap-10 py-12 md:grid-cols-[1.6fr_1fr_1fr]">
         <div className="space-y-4">
-          <p className="font-display text-3xl text-[var(--primary-strong)]">{siteConfig.brandName}</p>
+          <SiteLogo compact />
           <p className="max-w-md text-sm leading-7 text-[var(--muted)]">
             Trusted Ahmedabad property assistance focused on Science City, Purple Patch, and nearby
             premium localities for buyers, investors, and families.

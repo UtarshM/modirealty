@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f5f0e8;
-  --background-soft: #fcf8f3;
-  --foreground: #1f1d1a;
-  --muted: #6c655e;
-  --border: rgba(31, 29, 26, 0.1);
-  --card: rgba(252, 248, 243, 0.88);
+  --background: #edf4fb;
+  --background-soft: #f9fcff;
+  --foreground: #12263f;
+  --muted: #58718c;
+  --border: rgba(18, 38, 63, 0.1);
+  --card: rgba(249, 252, 255, 0.86);
   --card-strong: #ffffff;
-  --primary: #5f2f1e;
-  --primary-strong: #2b0f05;
-  --accent: #b88346;
-  --accent-soft: #ecd6bb;
-  --success: #1d6b4f;
-  --shadow: 0 24px 70px rgba(24, 18, 10, 0.12);
+  --primary: #1e5da8;
+  --primary-strong: #0d2d52;
+  --accent: #55a9e8;
+  --accent-soft: #dcedfb;
+  --success: #137b73;
+  --shadow: 0 24px 70px rgba(13, 45, 82, 0.12);
   --font-sans: "Avenir Next", "Segoe UI", sans-serif;
   --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
 }
@@ -29,9 +29,9 @@ html {
 body {
   margin: 0;
   background:
-    radial-gradient(circle at top left, rgba(184, 131, 70, 0.22), transparent 30%),
-    radial-gradient(circle at top right, rgba(95, 47, 30, 0.18), transparent 28%),
-    linear-gradient(180deg, var(--background-soft) 0%, var(--background) 55%, #efe5d7 100%);
+    radial-gradient(circle at top left, rgba(85, 169, 232, 0.2), transparent 28%),
+    radial-gradient(circle at top right, rgba(30, 93, 168, 0.18), transparent 28%),
+    linear-gradient(180deg, var(--background-soft) 0%, var(--background) 52%, #ddeaf8 100%);
   color: var(--foreground);
   font-family: var(--font-sans);
 }
@@ -71,7 +71,7 @@ img {
   align-items: center;
   gap: 0.5rem;
   border-radius: 999px;
-  border: 1px solid rgba(95, 47, 30, 0.12);
+  border: 1px solid rgba(30, 93, 168, 0.12);
   padding: 0.45rem 0.85rem;
   background: rgba(255, 255, 255, 0.7);
   color: var(--primary);
@@ -91,8 +91,8 @@ img {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(95, 47, 30, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(95, 47, 30, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(30, 93, 168, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 93, 168, 0.04) 1px, transparent 1px);
   background-size: 44px 44px;
   pointer-events: none;
 }
@@ -105,7 +105,17 @@ img {
   right: -110px;
   bottom: -150px;
   border-radius: 999px;
-  background: radial-gradient(circle, rgba(184, 131, 70, 0.22), transparent 68%);
+  background: radial-gradient(circle, rgba(85, 169, 232, 0.28), transparent 68%);
+  pointer-events: none;
+}
+
+.hero-glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(13, 45, 82, 0.9), rgba(30, 93, 168, 0.78)),
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.18), transparent 25%);
   pointer-events: none;
 }
 
