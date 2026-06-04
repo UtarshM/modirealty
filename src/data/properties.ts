@@ -31,7 +31,8 @@ export const properties: Property[] = [
       "Premium clubhouse and landscaped podium",
     ],
     amenities: ["Clubhouse", "Kids play area", "Parking", "Security", "Walking deck"],
-    image: "/properties/science-city-residence.svg",
+    image:
+      "https://images.pexels.com/photos/34360412/pexels-photo-34360412.jpeg?auto=compress&cs=tinysrgb&w=1200",
     featured: true,
     budgetBand: "Premium",
   },
@@ -51,7 +52,8 @@ export const properties: Property[] = [
       "Ideal for upgraded family living",
     ],
     amenities: ["Terrace deck", "High-speed lifts", "Gym", "Lounge", "Power backup"],
-    image: "/properties/purple-patch-penthouse.svg",
+    image:
+      "https://images.pexels.com/photos/18527678/pexels-photo-18527678.jpeg?auto=compress&cs=tinysrgb&w=1200",
     featured: true,
     budgetBand: "Luxury",
   },
@@ -71,7 +73,8 @@ export const properties: Property[] = [
       "Well-positioned for future value growth",
     ],
     amenities: ["Private garden", "Club access", "Visitor parking", "Security", "Open lawns"],
-    image: "/properties/shela-villa.svg",
+    image:
+      "https://images.pexels.com/photos/6414289/pexels-photo-6414289.jpeg?auto=compress&cs=tinysrgb&w=1200",
     featured: true,
     budgetBand: "Luxury",
   },
@@ -91,7 +94,8 @@ export const properties: Property[] = [
       "Practical pricing for first serious homebuyers",
     ],
     amenities: ["Community hall", "Indoor games", "Children zone", "Parking", "Security"],
-    image: "/properties/south-bopal-apartment.svg",
+    image:
+      "https://images.pexels.com/photos/32642370/pexels-photo-32642370.jpeg?auto=compress&cs=tinysrgb&w=1200",
     featured: true,
     budgetBand: "Mid",
   },
@@ -111,7 +115,8 @@ export const properties: Property[] = [
       "Connectivity to Chandkheda and SG Highway",
     ],
     amenities: ["Internal roads", "Street lights", "Entry gate", "Drainage", "Marked plots"],
-    image: "/properties/gota-plot.svg",
+    image:
+      "https://images.pexels.com/photos/31348040/pexels-photo-31348040.jpeg?auto=compress&cs=tinysrgb&w=1200",
     featured: true,
     budgetBand: "Mid",
   },
@@ -131,7 +136,8 @@ export const properties: Property[] = [
       "Quick access to Satellite and SG Highway",
     ],
     amenities: ["Gym", "Reception lobby", "Reserved parking", "CCTV", "Terrace sit-outs"],
-    image: "/properties/bodakdev-apartment.svg",
+    image:
+      "https://images.pexels.com/photos/27085225/pexels-photo-27085225.jpeg?auto=compress&cs=tinysrgb&w=1200",
     featured: true,
     budgetBand: "Premium",
   },

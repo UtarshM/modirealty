@@ -86,10 +86,10 @@ export default function HomePage() {
                     <div className="flex items-start justify-between gap-4">
                       <div>
                         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-white/80">
-                          Signature local presence
+                          Real Ahmedabad city visual
                         </p>
                         <h2 className="font-display mt-3 text-3xl leading-tight">
-                          A sharper blue identity for premium Ahmedabad property guidance.
+                          Real city imagery paired with curated flats, villas, and plots.
                         </h2>
                       </div>
                       <div className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em]">
@@ -99,11 +99,11 @@ export default function HomePage() {
 
                     <div className="relative overflow-hidden rounded-[1.6rem] border border-white/12 bg-white/8">
                       <Image
-                        src="/hero-science-city.svg"
-                        alt="Blue-toned skyline illustration for Modi Realty near Science City Ahmedabad"
+                        src="https://images.pexels.com/photos/17391303/pexels-photo-17391303.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                        alt="Ahmedabad city district view with modern buildings and roadways"
                         width={720}
                         height={480}
-                        className="h-auto w-full"
+                        className="h-auto w-full object-cover"
                         priority
                       />
                     </div>
@@ -130,8 +130,8 @@ export default function HomePage() {
                   </div>
                   <div className="mt-4 rounded-[1.5rem] bg-[var(--accent-soft)] p-4">
                     <p className="text-sm leading-7 text-[var(--primary-strong)]">
-                      We now use stronger visual presentation across the site while keeping the
-                      experience focused on real site visits, serious buyers, and fast inquiry action.
+                      The site now uses real property-style and Ahmedabad city imagery to make the
+                      browsing experience feel more grounded and location-connected.
                     </p>
                   </div>
                 </div>
